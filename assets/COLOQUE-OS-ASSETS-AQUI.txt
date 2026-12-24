@@ -1,0 +1,6 @@
+Coloque aqui os arquivos de imagem e GIF da pasta assets/ do site:
+- icone-s.webp
+- logo-hero.webp
+- logo-monocromatica.webp
+- seu-studio.gif
+(+ quaisquer imagens extras referenciadas em script.js, clients.js ou nos arquivos .css)
