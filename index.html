@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SEU Studio — Design, vídeo, sites e social media</title>
+  <meta name="description" content="Um time criativo para sua empresa. Design gráfico, sites, edição de vídeo e conteúdo para redes sociais em planos mensais.">
+  <link rel="icon" href="assets/icone-s.webp">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="cube.js"></script>
+  <script defer src="script.js"></script>
+  <script defer src="motion.js"></script>
+  <link rel="stylesheet" href="sections.css">
+  <script defer src="clients.js"></script>
+  <link rel="stylesheet" href="experience.css">
+  <script defer src="lenis.min.js"></script>
+  <script defer src="experience.js"></script>
+  <link rel="stylesheet" href="cover.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body id="inicio">
+  <div class="splash" aria-hidden="true"><img src="assets/icone-s.webp" alt=""></div>
+  <div id="tracker"></div>
+  <div id="pointer"></div>
+
+  <header>
+    <div class="wrap bar">
+      <a href="#inicio"><img class="logo" src="assets/logo-hero.webp" alt="Seu Studio"></a>
+      <nav id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#manifesto">O studio</a>
+        <a href="#processo">Processo</a>
+      </nav>
+      <a class="btn" href="#contato">Vamos conversar <i>↗</i></a>
+      <button class="hamb" aria-label="Menu" aria-controls="menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="brush" aria-hidden="true"></canvas>
+      <div class="cover">
+        <div class="lead">
+          <div class="intro">
+            <h1>
+              <span>Design e vídeo <svg class="kinetic-sparks" style="--spark-d:420ms;" aria-hidden="true" viewBox="0 0 36 36"><path d="M6 22 C8 14, 10 9, 13 4" stroke="var(--c-cyan)"/><path d="M13 26 C18 19, 23 14, 29 10" stroke="var(--c-magenta)"/><path d="M17 31 C23 28, 28 26, 34 25" stroke="var(--c-yellow)"/></svg></span>
+              <span>para sua <em>marca.</em></span>
+            </h1>
+            <p>Identidade visual, sites e redes sociais em um só plano mensal.</p>
+          </div>
+          <div class="satellite" aria-hidden="true"><canvas id="studio-cube"></canvas></div>
+        </div>
+        <div class="signature" aria-hidden="true">
+          <img src="assets/logo-monocromatica.webp" alt="">
+          <canvas id="foil"></canvas>
+        </div>
+        <div class="base">
+          <a class="btn hot" href="#contato" data-quote>Peça um orçamento <i>↗</i></a>
+          <span class="hint"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 2L21 12L13 14L10 22Z"/></svg><span>Passe o mouse sobre a marca</span></span>
+          <a class="more" href="#servicos">Ver serviços <i>↓</i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="story">
+      <div class="wrap block service-pin">
+        <small>Serviços</small>
+        <h2>O que <em>fazemos.</em></h2>
+        <div class="split">
+          <div id="services"></div>
+          <figure id="work" aria-label="Exemplos de serviços">
+            <div id="sample"></div>
+            <figcaption><span id="project-name" aria-live="polite"></span><span>Projeto conceitual</span></figcaption>
+          </figure>
+        </div>
+        <div class="service-progress" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <symbol id="seu-star" viewBox="0 0 32 32">
+          <path d="M16 1 C17.1 11.4, 20.6 14.9, 31 16 C20.6 17.1, 17.1 20.6, 16 31 C14.9 20.6, 11.4 17.1, 1 16 C11.4 14.9, 14.9 11.4, 16 1 Z" fill="currentColor"/>
+        </symbol>
+        <symbol id="kinetic-rays" viewBox="0 0 36 36">
+          <path d="M6 22 C8 14, 10 9, 13 4" stroke="var(--c-cyan)"/>
+          <path d="M13 26 C18 19, 23 14, 29 10" stroke="var(--c-magenta)"/>
+          <path d="M17 31 C23 28, 28 26, 34 25" stroke="var(--c-yellow)"/>
+        </symbol>
+      </defs>
+    </svg>
+
+    <section id="clientes" class="cv-section" aria-label="Clientes do SEU Studio">
+      <div class="container-xl cv-inner">
+        <div class="cv-header">
+          <div class="section-eyebrow">
+            <svg class="spark-4" style="color:var(--c-cyan);"><use href="#seu-star"/></svg>
+            <span>03 — Nossos clientes</span>
+          </div>
+          <h2 class="cv-heading" data-kt="words">Empresas que<br><em class="kinetic-underline-wrap">já atendemos.<svg class="kinetic-underline-svg" style="--ul-d:520ms;" viewBox="0 0 320 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13 C100 5, 220 5, 316 13" stroke="#FFF100"/></svg></em><svg class="kinetic-sparks" style="--spark-d:420ms;" aria-hidden="true" viewBox="0 0 36 36"><path d="M6 22 C8 14, 10 9, 13 4" stroke="var(--c-cyan)"/><path d="M13 26 C18 19, 23 14, 29 10" stroke="var(--c-magenta)"/><path d="M17 31 C23 28, 28 26, 34 25" stroke="var(--c-yellow)"/></svg></h2>
+        </div>
+        <div class="cv-arc" id="cvArc" role="group" aria-label="Marcas atendidas"></div>
+        <div class="cv-footer">
+          <div class="cv-name" id="cvName">Ambev</div>
+          <button id="details" aria-haspopup="dialog">Serviços realizados <i>↗</i></button>
+        </div>
+      </div>
+
+      <dialog id="client-focus" aria-labelledby="brand-name" data-lenis-prevent>
+        <button id="close-focus" autofocus aria-label="Fechar detalhes do cliente">×</button>
+        <img alt="" id="brand-image">
+        <div>
+          <small>Serviços realizados</small>
+          <h2 id="brand-name"></h2>
+          <h3 id="brand-service"></h3>
+          <p id="brand-text"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- =========================================================================
+         SEÇÃO 04 — DIFERENCIAIS (CREATIVE MANIFESTO: BRANCO ACINZENTADO #E5E6E7)
+    ========================================================================= -->
+    <section id="manifesto" class="manifesto-section">
+      <svg class="bg-contour-svg" style="top:12%;right:2%;width:440px;height:380px;opacity:0.12;" viewBox="0 0 440 380" aria-hidden="true">
+        <path d="M440 20 C290 60, 320 210, 180 230 C70 245, 40 320, -20 360" stroke="#57073B"/>
+      </svg>
+      <div class="container-xl">
+        <div class="manifesto-eyebrow" data-reveal>
+          <span>04 — NOSSA ESSÊNCIA</span>
+          <span>SEU STUDIO MANIFESTO</span>
+        </div>
+        <div class="manifesto-star-divider" data-reveal style="--rv-d:90ms;" aria-hidden="true">
+          <svg class="spark-4"><use href="#seu-star"/></svg>
+        </div>
+        <h2 class="manifesto-main" data-kt="chars">Seu time.<svg class="kinetic-sparks" style="--spark-d:460ms;" aria-hidden="true" viewBox="0 0 36 36"><path d="M6 22 C8 14, 10 9, 13 4" stroke="var(--c-cyan)"/><path d="M13 26 C18 19, 23 14, 29 10" stroke="var(--c-magenta)"/><path d="M17 31 C23 28, 28 26, 34 25" stroke="var(--c-yellow)"/></svg><br><em>Sua identidade.</em></h2>
+        <div class="manifesto-list">
+          <div class="manifesto-row">
+            <span class="manifesto-num">01</span>
+            <h2 class="manifesto-statement" data-kt="words">Tudo em um só lugar.</h2>
+            <p class="manifesto-note">Design gráfico, vídeo, web e social media operando sob a mesma direção criativa.</p>
+          </div>
+          <div class="manifesto-row">
+            <span class="manifesto-num">02</span>
+            <h2 class="manifesto-statement" data-kt="words">Criatividade sem burocracia.</h2>
+            <p class="manifesto-note">Alinhamento direto com quem cria, sem camadas intermediárias ou reuniões infinitas.</p>
+          </div>
+          <div class="manifesto-row">
+            <span class="manifesto-num">03</span>
+            <h2 class="manifesto-statement" data-kt="words">Compromisso com cada entrega.</h2>
+            <p class="manifesto-note">Rigor técnico de estúdio e velocidade de operação com entregas em 24 a 48h.</p>
+          </div>
+          <div class="manifesto-row">
+            <span class="manifesto-num">04</span>
+            <h2 class="manifesto-statement" data-kt="words">Seu time criativo, de verdade.</h2>
+            <p class="manifesto-note">Planos mensais transparentes, sem encargos trabalhistas e sem fidelidade obrigatória.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo">
+      <div class="block wrap split pin">
+        <div class="model"><canvas aria-label="Cubo do estúdio que se monta a cada etapa"></canvas></div>
+        <div>
+          <small>Processo</small>
+          <h2>Como <em>funciona.</em></h2>
+          <div id="steps"></div>
+          <div class="meter"><div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="block">
+      <div class="wrap closing">
+        <div class="sign" aria-hidden="true"><img src="assets/seu-studio.gif" width="384" height="421" alt=""></div>
+        <div class="invitation">
+          <small>06　/　Contato</small>
+          <h2>Vamos criar<br>algo <em>juntos?</em><svg class="kinetic-sparks" style="--spark-d:420ms;" aria-hidden="true" viewBox="0 0 36 36"><path d="M6 22 C8 14, 10 9, 13 4" stroke="var(--c-cyan)"/><path d="M13 26 C18 19, 23 14, 29 10" stroke="var(--c-magenta)"/><path d="M17 31 C23 28, 28 26, 34 25" stroke="var(--c-yellow)"/></svg></h2>
+          <p>Conta pra gente o que você tem em mente.</p>
+          <a class="btn hot" data-quote href="mailto:contato@seustudiodg.com.br">Conversar no WhatsApp <i>↗</i></a>
+          <a class="email" href="mailto:contato@seustudiodg.com.br">contato@seustudiodg.com.br</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="Rodapé institucional">
+    <div class="wrap site-footer-inner">
+      <div class="site-footer-main">
+        <div class="footer-brand-block">
+          <a class="footer-brand-link" href="#inicio" aria-label="SEU Studio — voltar ao início">
+            <img src="assets/logo-hero.webp" alt="SEU Studio" loading="lazy">
+          </a>
+          <p>Um time criativo para sua empresa. Design, vídeo e presença digital em uma só direção.</p>
+          <a class="footer-instagram" href="https://www.instagram.com/seustudiodg/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do SEU Studio, @seustudiodg">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r=".8" class="instagram-dot"/></svg>
+            <span>@seustudiodg</span>
+            <span class="footer-external" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="footer-column" role="navigation" aria-label="Navegação do rodapé">
+          <h2>Explorar</h2>
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#clientes">Clientes</a>
+          <a href="#manifesto">O studio</a>
+          <a href="#processo">Como funciona</a>
+        </div>
+
+        <div class="footer-column">
+          <h2>Especialidades</h2>
+          <a href="#servicos">Design gráfico</a>
+          <a href="#servicos">Web design e UI/UX</a>
+          <a href="#servicos">Vídeo e imagem</a>
+          <a href="#servicos">Social media</a>
+        </div>
+
+        <div class="footer-column footer-contact-column">
+          <h2>Vamos conversar?</h2>
+          <p>Tem um projeto em mente? Conta pra gente.</p>
+          <a class="footer-contact-link" href="#contato" data-quote>WhatsApp <span aria-hidden="true">↗</span></a>
+          <a class="footer-contact-link" href="mailto:contato@seustudiodg.com.br">E-mail <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="site-footer-bottom">
+        <span>© 2026 SEU Studio. Todos os direitos reservados.</span>
+        <a class="footer-back-top" href="#inicio" aria-label="Voltar ao topo da página">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
