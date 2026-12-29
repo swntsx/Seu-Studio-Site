@@ -138,9 +138,9 @@ h1{line-height:1.075;word-spacing:.035em}h1 .kinetic-sparks{margin-left:0}h1 em{
 #services [aria-expanded=true]:before{color:#ff369b}
 #services button:hover{padding-left:0}
 #clientes{isolation:isolate;background:#09090d;overflow:clip}
-#clientes .cv-inner{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:stretch;isolation:isolate;min-height:70svh;height:auto}
+#clientes .cv-inner{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:stretch;isolation:isolate}
 .cv-inner:before{content:'';position:absolute;inset:0 -15vw;background:radial-gradient(ellipse 44% 44% at 50% 56%,color-mix(in srgb,var(--brand) 52%,transparent),transparent),radial-gradient(ellipse 48% 8% at 50% 76%,#ffffff0c,transparent);z-index:-1;pointer-events:none}
-@property --brand{syntax:'<color>';inherits:true;initial-value:#1551c0}
+@property --brand{syntax:'<color>';inherits:true;initial-value:#9a4926}
 #clientes{transition:--brand .9s}
 #clientes .cv-heading{font-size:clamp(32px,min(4.3vw,6.8svh),76px);margin:15px 0 1.5vh}
 #cvArc{cursor:grab;height:clamp(238px,min(34vw,43svh),445px)}
@@ -220,3 +220,86 @@ h1{line-height:1.075;word-spacing:.035em}h1 .kinetic-sparks{margin-left:0}h1 em{
  #servicos .service-progress{margin-top:5px}
 }
 html:has(#client-focus[open]){overflow:hidden}
+
+/* Empresas que já atendemos */
+#clientes .cv-glint{position:absolute;aspect-ratio:1;pointer-events:none;overflow:visible;animation:cv-twinkle 4s ease-in-out infinite}
+@keyframes cv-twinkle{
+ 0%,100%{transform:translate(-50%,-50%) scale(.66) rotate(0);opacity:.78}
+ 30%{transform:translate(-50%,calc(-50% - 8px)) scale(1.12) rotate(80deg);opacity:1}
+ 58%{transform:translate(-50%,-50%) scale(.42) rotate(132deg);opacity:.48}
+ 78%{transform:translate(-50%,calc(-50% + 4px)) scale(.94) rotate(173deg)}
+ 100%{transform:translate(-50%,-50%) scale(.66) rotate(180deg)}
+}
+#clientes .cv-header .spark-4{display:inline-block;animation:cv-starTurn 4.8s ease-in-out infinite}
+@keyframes cv-starTurn{0%{rotate:0deg;scale:1}20%{rotate:90deg;scale:1.27;color:#009ade}42%{rotate:180deg;scale:.87}65%{rotate:270deg;scale:1.15;color:#ec008b}100%{rotate:360deg}}
+#clientes .kinetic-sparks{transform-origin:0 100%;animation:cv-cheer 3.6s ease-in-out infinite}
+@keyframes cv-cheer{0%,62%,100%{transform:none}72%{transform:rotate(-9deg) scale(1.25)}81%{transform:rotate(6deg) scale(.94)}90%{transform:rotate(-3deg) scale(1.1)}}
+#clientes .kinetic-sparks path{animation:cv-drawRay 3.6s ease-in-out infinite}
+@keyframes cv-drawRay{0%,48%,100%{stroke-dashoffset:0}61%{stroke-dashoffset:20}62%{stroke-dashoffset:-20}78%{stroke-dashoffset:0}}
+#clientes .in .kinetic-underline-svg{animation:cv-underlineDraw 6s ease-in-out infinite}
+@keyframes cv-underlineDraw{0%{stroke-dashoffset:330}16%,82%{stroke-dashoffset:0}100%{stroke-dashoffset:-330}}
+@media(max-width:760px){#clientes .cv-inner>.cv-glint{top:10%!important}#clientes .cv-inner>.cv-glint:nth-last-child(-n+2){top:89%!important}}
+
+
+/* ========================================
+   CLIENTES — CORREÇÃO DE PROPORÇÕES
+======================================== */
+
+#clientes .cv-sculpture img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center;
+  transition: scale 0.5s ease;
+}
+
+/* Igualar o tamanho visível sem alterar a proporção dos arquivos. */
+#clientes img[src$="pudim-passion.webp"] {
+  transform: translate(.45%, .7%) scale(1.19);
+}
+#clientes img[src$="maria-clara-icone.webp"] {
+  transform: translate(.4%, -.65%) scale(1.055);
+}
+#clientes[data-brand="pudim-passion"] { --reflexo: #ffba77; }
+#clientes[data-brand="maria-clara-icone"] { --reflexo: #ffe1a1; }
+#clientes .cv-arc::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  inset: 78% 6% -5%;
+  background: radial-gradient(ellipse 26% 9%,var(--reflexo,transparent),transparent),
+              radial-gradient(ellipse 46% 46%,var(--brand),transparent);
+  opacity: 0;
+  filter: blur(6px);
+  transition: opacity .65s;
+}
+#clientes:is([data-brand="pudim-passion"],[data-brand="maria-clara-icone"]) .cv-arc::before {
+  opacity: .56;
+}
+#clientes #brand-service, #clientes #details i {
+  color: var(--reflexo,#ff64b7);
+}
+@media(max-width:767px){
+  #clientes #brand-image{width:min(46vw,24svh)}
+}
+
+/* Up Impressão */
+#clientes img[src$="up.png"] {
+  transform: scale(1.215);
+}
+
+/* Bite Films */
+#clientes img[src$="bite-films.png"] {
+  transform: scale(1);
+}
+
+/* ========================================
+   CLIENTES — MODO FOCO
+======================================== */
+
+#brand-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  transform-origin: center;
+}
